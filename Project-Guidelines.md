@@ -34,4 +34,4 @@ The top of every source code file should have the following information included
 ```
 
 ## Tagging Commits
-TBD
+Some commits are tagged with version information, starting with 1.0.0. The convention for a version is `<major version>.<minor version>.<small changes>` where a `<major version>` represents a larger change, such as the addition of entire new features, `<minor version>` changes include smaller adjustments or adjustments to existing features, and `<small changes>` represent very minor changes or bug fixes.
