@@ -34,8 +34,8 @@ This stands for: 9600 Kb/s (baud rate), 8 bit word length, no parity, and 1 stop
 Also, Hardware Flow Control and Software Flow Control both need to be disabled.
 
 There are two different classifications of print commands: kernel printing and user printing.
-Kernel printing is for printing inside the core OS. This can be done with the `kprint!` and `kprintln!` macros.
-User printing is for printing outside of the core OS and can be done with the `print!` and `println!` macros.
+Kernel printing is for printing inside the core OS. This can be done using the `kprint!` and `kprintln!` macros.
+User printing is for printing outside of the core OS can be done using the `print!` and `println!` macros.
 
 
 
