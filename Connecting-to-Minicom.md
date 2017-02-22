@@ -9,6 +9,7 @@ In order to set the Minicom program up for the correct settings:
     - Type `A` to go to Serial Device.
       - Enter the tty that the microcontroller is registered as.
       - An example of this is listed here:
+            
             ```dmesg | grep tty
             [    0.000000] console [tty0] enabled
             [    0.743375] tty tty33: hash matches
