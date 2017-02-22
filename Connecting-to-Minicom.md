@@ -1,6 +1,7 @@
 The following is instructions on connecting the STM32F0 board to the Minicom program in order to use the serial port for transmitting characters when printing.
 
 In order to set the Minicom program up for the correct settings:
+
 1. Install Minicom. If running a Debian based distro, this can be done through the package manager. For other OS's  please refer to Google to figure it out.
 
 2. For initial setup, type `minicom -s` at the terminal.
