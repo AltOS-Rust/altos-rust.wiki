@@ -11,9 +11,9 @@ In order to set the Minicom program up for the correct settings:
       - An example of this is listed here:
             
             `dmesg | grep tty` 
-`[    0.000000] console [tty0] enabled `
-`[    0.743375] tty tty33: hash matches `
-`[34573.231000] cdc_acm 1-12:1.2: ttyACM0: USB ACM device` 
+            `[    0.000000] console [tty0] enabled` 
+            `[    0.743375] tty tty33: hash matches` 
+            `[34573.231000] cdc_acm 1-12:1.2: ttyACM0: USB ACM device` 
 
       - In this example the serial device is: /dev/ttyACM0
         * Note: the tty registered on your computer may be different as seen here.
