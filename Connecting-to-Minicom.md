@@ -41,4 +41,27 @@ Kernel printing is for printing inside the core OS. This can be done using the `
 User printing is for printing outside of the core OS can be done using the `print!` and `println!` macros.
 
 
+# MacOS instructions
 
+This was tested on MacOS 10.12.3. We will be using `screen` to connect to the serial port as it ships with the OS by default.
+
+Before plugging in the device:
+```bash
+SHELL$ ls /dev/cu.*
+/dev/cu.Bluetooth-Incoming-Port /dev/cu.lpss-serial1            /dev/cu.lpss-serial2
+```
+After plugging in device:
+```bash
+SHELL$ ls /dev/cu.*
+/dev/cu.Bluetooth-Incoming-Port /dev/cu.lpss-serial1            /dev/cu.lpss-serial2            /dev/cu.usbmodem1453
+```
+
+We can see the device shows up as `/dev/cu.usbmodem1453`. Your results may vary, so we will call the previous dev device `<dev device>`. Now we want to connect to it. We can use `screen` to do this, or minicom if you prefer. `screen` ships with MacOS, so it may be easier to try. 
+
+Connect:
+```bash
+screen <dev device> 9600
+# with our previous device handle
+screen /dev/cu.usbmodem1453 9600
+```
+You may have to hit return/enter a few times to get screen to display the serial prompt. If you get permission denied errors for the device, prefix the command with `sudo`. 
