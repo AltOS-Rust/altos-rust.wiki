@@ -19,7 +19,7 @@ In order to set the Minicom program up for the correct settings:
 
       - In this example the serial device is: /dev/ttyACM0
         * Note: the tty registered on your computer may be different as seen here.
-    - For Bps/Par/Bits the setting should be: `9600 8N1` for the current
+    - For Bps/Par/Bits the setting should be: `115200 8N1` for the current
       configuration of the Usart2 peripheral.
     - Hardware Flow Control and Software Flow Control should both be set to: `No`
     - Press Enter to return to the main menu.
